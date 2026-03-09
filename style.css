@@ -1,0 +1,62 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(248, 213, 235);
+    color: black;
+}
+
+h1{
+    color: rgb(158, 59, 250);
+
+}
+
+p{
+    font-size: 18px;
+}
+
+h2{
+    color: rgb(227, 76, 247);
+}
+
+h3{
+    color: rgb(80, 12, 88);
+}
+
+footer{
+  
+    justify-items: left;
+    width: 100%;
+    background-color: rgb(238, 129, 156);
+    height: 100px;
+    margin: 5px;
+}
+
+.contenedor{
+    display: flex;
+    justify-items: space-around;
+    width: 90%;
+    background-color: rgb(233, 184, 255);
+    height: 90px;
+    margin: 0%;
+}
+.caja1{
+    background-color: rgb(170, 92, 157);
+    color: aliceblue;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+}
+
+.caja2{
+    background-color: rgb(170, 92, 157);
+    color: aliceblue;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+}
+.caja3{
+    background-color: rgb(170, 92, 157);
+    color: aliceblue;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+}
