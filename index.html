@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Entregable 4</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function mostrarMensaje() {
+            alert("¡Bienvenidos a mi página web!");
+        }
+        document.addEventListener("DOMContentLoaded", function () {
+        
+          const form = document.getElementById("contactForm");
+        
+          form.addEventListener("submit", function(event) {
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+        
+            if (name === "" || email === "") {
+              alert("Por favor, completa todos los campos.");
+              event.preventDefault();
+            } else {
+              alert("¡Formulario enviado correctamente!");
+            }
+          });
+        
+        });
+        </script>
+</head>
+<body>
+    <h1>Alejandra Santos Hinestroza</h1>
+    <br>
+    <button onclick="mostrarMensaje()">Bienvenidos</button><br>
+    <h2>Auto-Biografia</h2>
+    <p>Naci el 8 de noviembre del 2006, siendo la mayor de dos hermanas, a los dos años nacio mi hermana. Inicie mis estudios a los 4 años 
+        en la Institucion Educativa Distrital Tecnico de Rebolo, en el curso de Transicion. A los 11 años mi padre abandono el hogar, 
+        por ese motivo nos fuimos a vivir a la casa de mi abuela. A los 17 años me gradue de bachiller, ademas de Tecnico en Operaciones 
+        Logisticas y al año siguiente ingrese a la Institucion Universitaria de Barranquilla, donde empeze mi carrera de Negocios 
+        Internacionales la cual sigue en proceso. 
+    </p><br>
+    <h3>Animal Favorito</h3>
+    <img src="tigre2432.webp" alt="tigre"><br>
+    <h2>Cancion favorita</h2>
+    <p>Puedes encontrarla en</p>
+    <a href="https://youtu.be/az5OwltW5dI?si=oKN6FgNdVcVpLaIe">Cancion</a>
+    <br>
+    <h3>Habilidades</h3>
+    <div class="contenedor">
+        <div class="caja">Trabajo en Equipo</div>
+        <div class="caja1">Capacidad de Adactacion</div>
+        <div class="caja">Gestión de cadenas de suministro internacionales</div>
+        <div class="caja2">Dominio de idiomas nivel basico</div>
+        <div class="caja">Gestion de Inventario</div>
+        <div class="caja3">Comunicacion y Colaboracion</div>
+        <div class="caja">Transporte y Logistica</div>
+
+    </div> <br>
+    <h2>Hobbies Favoritos</h2>
+      <ul>
+         <li>Manualidades</li>
+         <li>Escuchar musica</li>
+         <li>Leer Historias de Romance</li>
+        <li>Ver Series</li>
+
+      </ul>
+
+    <h2>Tareas del Día</h2>
+       <ol>
+         <li>Despertar temprano</li>
+         <li>Ir a clases</li>
+         <li>Hacer tarea de programación</li>
+         <li>Tareas del hogar</li>
+         <li>Descansar</li>
+       </ol>
+
+<h2>Horario de Actividades</h2>
+<table border="1">
+    <thead><tr><th>Día</th><th>Mañana</th><th>Tarde</th><th>Noche</th></tr></thead>
+
+    <tbody><tr><td>Lunes</td>
+        <td>Estudiar</td><td>Clases</td><td>Series</td></tr>
+    <tr><td>Martes</td>
+        <td>Ejercicio</td><td>Clases</td><td>Leer</td></tr>
+    <tr><td>Miércoles</td>
+        <td>Estudiar</td><td>Tareas</td><td>Música</td></tr>
+<tr><td>Jueves</td>
+<td>Clases</td><td>Programar</td><td>Videojuegos</td></tr>
+<tr><td>Viernes</td>
+<td>Clases</td><td>Amigos</td><td>Película</td></tr>
+</tbody>
+</table>
+
+    <h2>Formulario de Contacto</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Nombre">
+        <input type="email" id="email" placeholder="Correo">
+        <button type="submit">Enviar</button>
+      </form>
+
+    <footer>
+        <p>Contacto:</p>
+        
+        <ul>
+            <li>Email: tunombre@ejemplo.com</li>
+            <li>Teléfono: +34 600 123 456</li>
+            <li>Dirección: Calle Ficticia 123, Ciudad, País</li>
+        </ul>
+    </footer>
+</body>
+</html>
